@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ReceiptPage } from '../views/ReceiptPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Transaction Receipt — SIMPLE 2X"
+  description="View verified BNB Smart Chain transaction receipts on SIMPLE 2X."
+>
+  <ReceiptPage client:only="react" />
+</Layout>

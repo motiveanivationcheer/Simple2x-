@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { WorkerDashboardPage } from '../views/WorkerDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Worker Earning Desk — SIMPLE 2X"
+  description="Browse funded tasks, upload completion proof, track pending approvals, and withdraw 70% net BNB payouts."
+>
+  <WorkerDashboardPage client:only="react" />
+</Layout>

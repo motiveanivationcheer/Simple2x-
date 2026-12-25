@@ -1,0 +1,11 @@
+---
+import { Navbar as NavbarIsland } from './Navbar';
+
+interface Props {
+  activePath?: string;
+}
+
+const { activePath = '/' } = Astro.props;
+---
+
+<NavbarIsland client:load activePath={activePath} />

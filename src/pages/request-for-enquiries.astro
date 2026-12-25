@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { EnquiryPage } from '../views/EnquiryPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="REQUEST FOR ENQUIRIES — SIMPLE 2X"
+  description="Submit support enquiries for payments, tasks, activation, withdrawals, and marketplace access on SIMPLE 2X."
+>
+  <EnquiryPage client:only="react" />
+</Layout>

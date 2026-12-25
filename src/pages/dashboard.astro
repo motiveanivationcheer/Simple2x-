@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { DashboardPage } from '../views/DashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Dashboard — SIMPLE 2X"
+  description="BNB Smart Chain Mainnet trading overview, verified BEP-20 markets, and custody wallet balance."
+>
+  <DashboardPage client:only="react" />
+</Layout>

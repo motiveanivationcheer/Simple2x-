@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ActivatePage } from '../views/ActivatePage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Account Activation — SIMPLE 2X"
+  description="Complete your NGN 5,000 live FX converted BNB Smart Chain activation to unlock Earner or Employer access."
+>
+  <ActivatePage client:only="react" />
+</Layout>

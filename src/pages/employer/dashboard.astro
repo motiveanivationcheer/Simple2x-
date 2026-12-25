@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { CreatorDashboardPage } from '../../views/CreatorDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Employer Dashboard — SIMPLE 2X"
+  description="Create tasks, fund 70% worker escrow budgets, review submitted evidence, and approve payouts."
+>
+  <CreatorDashboardPage client:only="react" />
+</Layout>

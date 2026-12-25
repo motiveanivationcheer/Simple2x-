@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { MarketplacePage } from '../views/MarketplacePage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="BEP-20 Marketplace — SIMPLE 2X"
+  description="Browse and trade verified BEP-20 tokens on BNB Smart Chain Mainnet via PancakeSwap V2 or platform custody."
+>
+  <MarketplacePage client:only="react" />
+</Layout>

@@ -1,0 +1,80 @@
+---
+import '../index.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'SIMPLE 2X — BNB Smart Chain Trading & Token Studio',
+  description = 'Trade verified BEP-20 tokens, manage BNB Smart Chain Mainnet wallets, and deploy smart contracts on SIMPLE 2X.',
+} = Astro.props;
+
+const runtimeEnv = (Astro.locals as any)?.runtime?.env || {};
+const procEnv = typeof process !== 'undefined' ? process.env : {};
+
+const safePublicConfig = {
+  chainId: Number(
+    runtimeEnv.PUBLIC_BNB_CHAIN_ID ||
+      runtimeEnv.BNB_CHAIN_ID ||
+      procEnv.PUBLIC_BNB_CHAIN_ID ||
+      import.meta.env.PUBLIC_BNB_CHAIN_ID ||
+      56
+  ),
+  receivingWallet: String(
+    runtimeEnv.PUBLIC_BNB_RECEIVING_WALLET ||
+      runtimeEnv.BNB_RECEIVING_WALLET ||
+      procEnv.PUBLIC_BNB_RECEIVING_WALLET ||
+      import.meta.env.PUBLIC_BNB_RECEIVING_WALLET ||
+      ''
+  ).trim(),
+  walletConnectProjectId: String(
+    runtimeEnv.VITE_WALLET_CONNECT_PROJECT_ID ||
+      procEnv.VITE_WALLET_CONNECT_PROJECT_ID ||
+      import.meta.env.VITE_WALLET_CONNECT_PROJECT_ID ||
+      runtimeEnv.VITE_WALLETCONNECT_PROJECT_ID ||
+      runtimeEnv.VITE_PROJECT_ID ||
+      runtimeEnv.PUBLIC_WALLETCONNECT_PROJECT_ID ||
+      runtimeEnv.WALLETCONNECT_PROJECT_ID ||
+      procEnv.PUBLIC_WALLETCONNECT_PROJECT_ID ||
+      import.meta.env.PUBLIC_WALLETCONNECT_PROJECT_ID ||
+      ''
+  ).trim(),
+  googleMapsApiKey: String(
+    runtimeEnv.VITE_GOOGLE_MAPS_API_KEY ||
+      procEnv.VITE_GOOGLE_MAPS_API_KEY ||
+      import.meta.env.VITE_GOOGLE_MAPS_API_KEY ||
+      ''
+  ).trim(),
+};
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="theme-color" content="#070B14" />
+    <link rel="icon" type="image/jpeg" href="/images/intercooler-emblem.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script is:inline define:vars={{ safePublicConfig }}>
+      window.__TRADE_CONFIG__ = safePublicConfig;
+      window.__INTERCOOLER_CONFIG__ = safePublicConfig;
+    </script>
+  </head>
+  <body class="bg-[#070B14] text-slate-100 min-h-screen antialiased selection:bg-[#D4AF37]/30 selection:text-[#FDE68A]">
+    <slot />
+  </body>
+</html>

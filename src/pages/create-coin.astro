@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { CreateCoinPage } from '../views/CreateCoinPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Create Your Coin (BEP-20) — SIMPLE 2X"
+  description="Compile and deploy verified Solidity 0.8.39 BEP-20 tokens directly onto BNB Smart Chain Mainnet."
+>
+  <CreateCoinPage client:only="react" />
+</Layout>

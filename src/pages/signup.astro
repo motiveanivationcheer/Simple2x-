@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SignupPage } from '../views/SignupPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Create Account — SIMPLE 2X"
+  description="Create a SIMPLE 2X trading account for BNB Smart Chain Mainnet."
+>
+  <SignupPage client:only="react" />
+</Layout>

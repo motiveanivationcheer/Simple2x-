@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { VideoSellerDashboardPage } from '../views/VideoSellerDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Video Seller Dashboard — I LOVE SEXXX | SIMPLE 2X"
+  description="Complete 18+ KYC verification, upload performer consent records, publish protected videos, and earn 70% net payouts on SIMPLE 2X."
+>
+  <VideoSellerDashboardPage client:only="react" />
+</Layout>

@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { TradePage } from '../views/TradePage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Multichain Trading Terminal — SIMPLE 2X"
+  description="Swap, buy, sell, and bridge real tokens across Ethereum, BNB Smart Chain, Polygon, Base, Arbitrum, Optimism, Avalanche, and Solana."
+>
+  <TradePage client:only="react" />
+</Layout>

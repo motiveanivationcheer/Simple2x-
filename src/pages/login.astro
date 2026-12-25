@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { LoginPage } from '../views/LoginPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Sign In — SIMPLE 2X"
+  description="Sign in to SIMPLE 2X to access your BNB Smart Chain Mainnet trading desk and BEP-20 portfolio."
+>
+  <LoginPage client:only="react" />
+</Layout>

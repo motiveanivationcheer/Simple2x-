@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ChatPage } from '../views/ChatPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Contact & Support — SIMPLE 2X"
+  description="Contact SIMPLE 2X desk support, join Telegram and WhatsApp communities, and resolve BNB Smart Chain settlements."
+>
+  <ChatPage client:only="react" />
+</Layout>

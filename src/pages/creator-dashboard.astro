@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { CreatorDashboardPage } from '../views/CreatorDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Task Creator Desk — SIMPLE 2X"
+  description="Create and escrow-fund micro-task campaigns, set rewards in NGN/BNB, and review verified worker submissions."
+>
+  <CreatorDashboardPage client:only="react" />
+</Layout>

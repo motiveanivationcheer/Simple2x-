@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { WalletPage } from '../views/WalletPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="BNB Wallet & Ledger — SIMPLE 2X"
+  description="Connect MetaMask or WalletConnect on BNB Smart Chain Mainnet, deposit BNB with RPC verification, and track withdrawals."
+>
+  <WalletPage client:only="react" />
+</Layout>

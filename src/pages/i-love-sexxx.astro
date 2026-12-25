@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { AdultMarketplacePage } from '../views/AdultMarketplacePage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="I LOVE SEXXX (18+) — SIMPLE 2X"
+  description="18+ age-gated and consent-verified video marketplace on SIMPLE 2X with live FX settlement and private streaming."
+>
+  <AdultMarketplacePage client:only="react" />
+</Layout>

@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { AdminDashboardPage } from '../../views/AdminDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Admin Console — SIMPLE 2X"
+  description="Administrator withdrawal review queue, BEP-20 directory management, Coin Studio approvals, and BNB Mainnet settings."
+>
+  <AdminDashboardPage client:only="react" />
+</Layout>

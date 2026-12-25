@@ -1,0 +1,14 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { TokenDetailsPage } from '../../views/TokenDetailsPage';
+
+export const prerender = false;
+const tokenId = String(Astro.params.id || '');
+---
+
+<Layout
+  title={`BEP-20 Token Details — SIMPLE 2X`}
+  description="Inspect verified BNB Smart Chain BEP-20 contract status, live prices, slippage protection, and trade history."
+>
+  <TokenDetailsPage client:only="react" tokenId={tokenId} />
+</Layout>

@@ -1,0 +1,10 @@
+name = "intercooler-service"
+compatibility_date = "2024-08-04"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "intercooler_service_db"
+database_id = "a228b21b-8617-4319-b2b2-f1a03171cb69"
+migrations_dir = "migrations"

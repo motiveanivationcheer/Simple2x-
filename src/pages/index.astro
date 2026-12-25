@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { DashboardPage } from '../views/DashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="SIMPLE 2X — BNB Smart Chain Trading & Token Studio"
+  description="Trade verified BEP-20 tokens, manage BNB Smart Chain Mainnet wallets, and deploy smart contracts on SIMPLE 2X."
+>
+  <DashboardPage client:only="react" />
+</Layout>

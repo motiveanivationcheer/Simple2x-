@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { AdultMarketplacePage } from '../views/AdultMarketplacePage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Video Buyer Dashboard — I LOVE SEXXX | SIMPLE 2X"
+  description="Stream unlocked 18+ verified video releases and view payment receipts on SIMPLE 2X."
+>
+  <AdultMarketplacePage client:only="react" />
+</Layout>

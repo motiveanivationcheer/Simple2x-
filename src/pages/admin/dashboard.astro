@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { AdminDashboardPage } from '../../views/AdminDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Developer Admin Dashboard — SIMPLE 2X"
+  description="Developer 30% commission wallet, Earner and Employer metrics, task escrow moderation, and BSC network controls."
+>
+  <AdminDashboardPage client:only="react" />
+</Layout>

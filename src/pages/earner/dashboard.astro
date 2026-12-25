@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { WorkerDashboardPage } from '../../views/WorkerDashboardPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Earner Dashboard — SIMPLE 2X"
+  description="Browse funded tasks, upload completion evidence, track pending approvals, and withdraw earnings on BNB Smart Chain."
+>
+  <WorkerDashboardPage client:only="react" />
+</Layout>

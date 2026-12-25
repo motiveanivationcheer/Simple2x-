@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SupportPage } from '../views/SupportPage';
+
+export const prerender = false;
+---
+
+<Layout
+  title="Contact & Support — SIMPLE 2X"
+  description="Contact SIMPLE 2X support, join our official Telegram and WhatsApp communities, and browse FAQs and troubleshooting guides."
+>
+  <SupportPage client:only="react" />
+</Layout>
