@@ -5,6 +5,6 @@ pages_build_output_dir = "dist"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "intercooler_service_db"
-database_id = "a228b21b-8617-4319-b2b2-f1a03171cb69"
+database_name = "xxsimple2x"
+database_id = "c7d1a349-573b-4567-b2ff-36cfce177fa9"
 migrations_dir = "migrations"
